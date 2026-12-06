@@ -1,0 +1,6 @@
+{
+  "name": "MediBook",
+  "description": "MediBook — Full-stack Doctor Appointment Booking System with Patient, Doctor, and Admin portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
